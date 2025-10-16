@@ -1,0 +1,87 @@
+ body {
+            font-family: 'Poppins', sans-serif;
+            background: #f9f9f9;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .menu-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 20px;
+            justify-items: center;
+        }
+
+        .card {
+            display: flex;
+            align-items: flex-start;
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            width: 100%;
+            max-width: 500px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+        }
+
+
+        .card img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin: 15px;
+            flex-shrink: 0;
+        }
+
+        .card-content {
+            padding: 15px 15px 15px 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex: 1;
+        }
+
+        .tag {
+            background: #e0f2fe;
+            color: #0284c7;
+            font-size: 0.8rem;
+            font-weight: 600;
+            border-radius: 20px;
+            padding: 4px 10px;
+            width: fit-content;
+            margin-bottom: 6px;
+        }
+
+        .card-content h3 {
+            margin: 5px 0;
+            font-size: 1.1rem;
+            color: #111;
+        }
+
+        .description {
+            font-size: 0.9rem;
+            color: #555;
+            margin-bottom: 10px;
+            line-height: 1.4;
+        }
+
+        .price {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .price del {
+            color: #999;
+            margin-right: 5px;
+        }
+
+        .price span {
+            color: #16a34a;
+            font-weight: 600;
+        }

@@ -1,0 +1,62 @@
+h1{ color: #720b0b;}
+h1{font-size: xx-large;}
+h1{text-align: center;}
+h1{padding: 20px;}
+h1{ color: #591010;}
+h1{font-size: 40px;}
+h1{text-align: center;}
+h1{padding: 20px;}
+h1{font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif}
+
+
+img{display: block;}
+img{width: 500px}
+
+
+body{ font-family: Arial, Helvetica, sans-serif;}
+body{ background-color: rgb(223, 209, 209);}
+body{line-height: 1.6;}
+body{padding-bottom: 100px;}
+
+
+
+
+footer{background-color: rgb(155, 127, 60);}
+footer{width: 100%;}
+footer{padding: 15px;}
+footer{box-shadow: 0-2px 5px rgba(rgb(135, 42, 42), green, rgb(116, 116, 177), alpha);}
+
+
+
+h1{font-size: 40px;}
+h1{text-align: center;}
+h1{padding: 20px;}
+h1{font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serifh;}
+
+h2{padding: 20px;}
+
+
+body{ font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;}
+body{ background-color: rgb(255, 255, 255);}
+body{line-height: 1.6;}
+body{padding-bottom: 100px;}
+body{ background-color: rgba(236, 236, 236, 0.546);}
+
+header{top: 2;}
+header{width: 100%;}
+header{background-color:rgb(220, 212, 212);}
+header{padding: 15px;}
+header{color: #333;}
+header{ font-size: 18px;}
+header{text-align: center;}
+header{border-bottom: 1px solid #fafafa;}
+
+
+footer{background-color: rgb(247, 247, 247);}
+footer{width: 100%;}
+footer{padding: 15px;}
+footer{box-shadow: 0-2px 5px rgba(rgb(253, 253, 253), green, rgb(116, 116, 177), alpha);}
+
+img{display: block;}
+img{width: 500px}
+

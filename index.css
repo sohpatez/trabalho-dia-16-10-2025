@@ -1,0 +1,41 @@
+h1{ color: #5b0d0d;}
+h1{font-size: 40px;}
+h1{text-align: center;}
+h1{padding: 20px;}
+h1{font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serifh;}
+
+h2{padding: 20px;}
+h2{color: #5b0d0d;}
+
+
+
+
+
+body{ font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;}
+body{ background-color: rgba(45, 20, 20, 0.546);}
+body{line-height: 1.6;}
+body{padding-bottom: 100px;}
+body{background-color:rgb(209, 172, 172);}
+header{top: 2;}
+header{background-color:rgb(255, 255, 255);}
+header{width: 100%;}
+header{padding: 15px;}
+header{color: #fff8f8;}
+header{ font-size: 18px;}
+header{text-align: center;}
+header{border-bottom: 1px solid #fafafa;}
+
+p{color: rgb(101, 42, 43);}
+p{font-size: 25px;}
+p{line-height: 1.5;}
+p{text-align: justify;}
+footer{background-color: rgba(250, 248, 255, 0.728);}
+footer{width: 100%;}
+footer{padding: 15px;}
+footer{box-shadow: 0-2px 5px rgba(rgb(0, 0, 0), green, rgb(116, 116, 177), alpha);}
+
+img{display: block;}
+img{width: 500px}
+
+a:hover{color: rgb(255, 0, 0);}
+
